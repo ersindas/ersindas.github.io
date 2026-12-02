@@ -18,7 +18,7 @@ Prior to joining Illinois Tech, I was a postdoctoral researcher in the [Burdick 
 
 News
 ======
-[December 2, 2026] I have joined the Editorial Board of [IEEE Robotics and Automation Letters (RA-L)](https://www.ieee-ras.org/publications/ra-l/) as an Associate Editor for *Aerial and Field Robotics & Theoretical Foundations*. I look forward to working with the Senior Editor for this area, [Professor Soon-Jo Chung](https://www.cms.caltech.edu/people/sjchung).
+**[December 2, 2026]** I have joined the Editorial Board of [IEEE Robotics and Automation Letters (RA-L)](https://www.ieee-ras.org/publications/ra-l/) as an *Associate Editor* for *Aerial and Field Robotics & Theoretical Foundations*. I look forward to working with the Senior Editor for this area, [Professor Soon-Jo Chung](https://www.cms.caltech.edu/people/sjchung).
 
 **[October 21, 2026]** I gave a seminar on *Robust and Adaptive Safety-Critical Control of Autonomous Systems* as part of the Decision and Control Seminar Series at the University of Illinois Urbana-Champaign (UIUC). [Link](https://calendars.illinois.edu/detail/6991/33564599)
 
