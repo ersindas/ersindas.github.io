@@ -5,7 +5,7 @@ permalink: /RCL/
 author_profile: true
 ---
 
-Our research focuses on safety-critical control of robotic and autonomous systems. We develop robust and adaptive controllers that enforce safety and input constraints in the presence of model uncertainty and state estimation errors.
+Our research focuses on safety-critical control of robotic and autonomous systems. We develop robust and adaptive controllers that guarantee safety in the presence of model uncertainty and state estimation errors.
 
 ## Lab Members
 
