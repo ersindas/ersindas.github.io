@@ -6,6 +6,9 @@
 
 main:
 
+  - title: "RCL"
+    url: /RCL/
+
   - title: "Research"
     url: /Research/
 
