@@ -8,5 +8,11 @@ author_profile: true
 {% include base_path %}
 
 {% for post in site.teaching reversed %}
-  {% include archive-single.html %}
+  <div class="list__item">
+    <article class="archive__item">
+      <h2 class="archive__item-title"><a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ post.title | escape }}</a></h2>
+      <p>{{ post.semester }} &middot; <i>{{ post.venue }}</i>{% if post.syllabus %} &middot; <a href="{{ post.syllabus }}" aria-label="{{ post.title | escape }} syllabus, {{ post.semester }} (PDF)">Syllabus (PDF)</a>{% endif %}</p>
+      {{ post.excerpt | markdownify }}
+    </article>
+  </div>
 {% endfor %}
