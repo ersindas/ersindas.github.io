@@ -8,7 +8,7 @@ redirect_from:
 ---
 Welcome!
 
-I am an Assistant Professor in the [Department of Mechanical, Materials, and Aerospace Engineering](https://www.iit.edu/mmae) at [Illinois Institute of Technology](https://www.iit.edu), where I direct the Robust Control Lab (RCL).
+I am an Assistant Professor in the [Department of Mechanical, Materials, and Aerospace Engineering](https://www.iit.edu/mmae) at [Illinois Institute of Technology](https://www.iit.edu), where I direct the [Robust Control Lab (RCL)](/RCL/).
 
 At RCL, our research focuses on robust and adaptive safe control, state estimation, and system identification for robotic and autonomous systems. We develop experimentally validated, optimization-based control methods that integrate control theory and machine learning for real-world feedback control implementations.
 
