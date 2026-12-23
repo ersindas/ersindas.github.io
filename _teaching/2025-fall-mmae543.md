@@ -9,6 +9,6 @@ semester: "Spring 2026"
 syllabus: /files/MMAE-549-Optimal-Control-Spring-2026-Syllabus.pdf
 ---
 
-Students study how to minimize a performance cost subject to system dynamics and constraints. Topics include dynamic programming, model predictive control, and control barrier functions. In the final project, students compare a constrained controller with a baseline in closed-loop simulation, measuring performance, constraint satisfaction, and computation time.
+Students learn to formulate and solve optimal control problems for linear and nonlinear systems. They use the calculus of variations to derive necessary conditions for optimality and dynamic programming to obtain optimal feedback laws. The course also covers model predictive control, safety-critical control using control barrier functions, and reinforcement learning.
 
 [{{ page.semester }} syllabus (PDF)]({{ page.syllabus }})

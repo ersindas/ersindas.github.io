@@ -9,6 +9,6 @@ semester: "Fall 2026"
 syllabus: /files/MMAE-543-Modern-Control-Systems-Fall-2026-Syllabus.pdf
 ---
 
-Students design feedback controllers and state estimators for continuous-time and discrete-time linear systems. In the final project, they compare two control designs for a multivariable system and test how modeling errors, disturbances, or sensor noise affect tracking accuracy and control effort.
+This graduate course introduces state-space methods for linear systems in continuous and discrete time. Students learn to analyze stability, controllability, and observability and to design feedback controllers using pole placement and linear quadratic regulation. They also learn how to estimate unmeasured states using observers and Kalman filters.
 
 [{{ page.semester }} syllabus (PDF)]({{ page.syllabus }})
