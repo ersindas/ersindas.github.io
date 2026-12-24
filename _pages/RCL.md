@@ -29,7 +29,7 @@ Our research focuses on safety-critical control of robotic and autonomous system
 
 ### Former Members
 
-- [Benjamin Jetton](https://www.aoe.vt.edu/people/faculty/joerger/personal-page/people.html) (now a PhD student in Aerospace and Ocean Engineering at Virginia Tech)
+- Benjamin Jetton (now a PhD student in Aerospace Engineering at Virginia Tech)
 
 ## Lab Equipment
 
