@@ -27,6 +27,10 @@ Our research focuses on safety-critical control of robotic and autonomous system
 - Patrick Andrei Tenedor
 - Joo-Yeol Yoon
 
+### Former Members
+
+- [Benjamin Jetton](https://www.aoe.vt.edu/people/faculty/joerger/personal-page/people.html) (now a PhD student in Aerospace and Ocean Engineering at Virginia Tech)
+
 ## Lab Equipment
 
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:1.5em 1em;text-align:center;">
